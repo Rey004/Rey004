@@ -100,23 +100,19 @@
 <br/><br/>
 
 <p align="center">
-  <a href="https://github.com/Rey004">
     <img
       width="60%"
       alt="streak stats"
       src="https://streak-stats.demolab.com?user=Rey004&hide_border=true&background=0d0d0d&stroke=222222&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=cccccc&currStreakNum=ffffff&sideNums=ffffff&dates=999999"
     />
-  </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Rey004">
     <img
       width="100%"
       alt="contribution graph"
-      src="https://github-readme-activity-graph.vercel.app/graph?username=Rey004&bg_color=0d0d0d&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=ffffff&hide_border=true&custom_title=contribution%20signal"
+      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Rey004&bg_color=0d0d0d&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=ffffff&hide_border=true&custom_title=contribution%20signal"
     />
-  </a>
 </p>
 
 <br/>

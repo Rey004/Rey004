@@ -59,6 +59,15 @@
 
 ```txt
 ┌─ projects ───────────────────────────────────────┐
+│                                                  |
+|  ▸ Civitas Lens/          ░░  live               │
+│    Civitas Lens is a multilingual, voice-first   |
+|    civic grievance reporting and municipal       |
+|    operations platform                           │
+|                                                  |
+│  ▸ uidex/            ▒▒  live                    │
+│    One digital index for frontend UI craft       |
+|                                                  │
 │  ▸ RepoStory/          ░░  live                  │
 │    RepoStory turns any public GitHub             |
 |    repository into a beautifully styled,         |
@@ -66,17 +75,8 @@
 |                                                  |
 │  ▸ DinoDash/            ▒▒  live                 │
 │    Chrome Extention that let you have chrome     |
-|    new tab ui                                    │
+|    new tab ui                                    |
 │                                                  │
-│  ▸ shellmaxxing/          ░░  live               │
-│    A package that gives you commands, there      |
-|    explaination and risk analysis by simple      |
-|    input statements                              │
-│                                                  │
-│  ▸ Code-Vantage/        ▓▓  live                 │
-│    3d interactive web design agency site         │
-│                                                  │
-│  status: 4 active  ·  ∞ in the backlog           │
 └──────────────────────────────────────────────────┘
 ```
 
@@ -86,13 +86,13 @@
 
 <sub>
   ↳ open
+  <a href="https://github.com/Rey004/CivitasLens-V2"><code>Civitas Lens</code></a>
+  ·
+  <a href="https://github.com/Rey004/UIDex"><code>uidex</code></a>
+  ·
   <a href="https://github.com/Rey004/RepoStory"><code>RepoStory</code></a>
   ·
   <a href="https://github.com/Rey004/DinoDash"><code>DinoDash</code></a>
-  ·
-  <a href="https://github.com/Rey004/shellmaxxing"><code>shellmaxxing</code></a>
-  ·
-  <a href="https://codevantage.in/"><code>Code-Vantage</code></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/Rey004?tab=repositories">all repos →</a>
 </sub>

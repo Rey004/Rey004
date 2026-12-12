@@ -26,6 +26,31 @@
 
 <br clear="all"/>
 
+<!-- ══════════════ SHIPPED PRODUCTS ══════════════ -->
+### `~ $ ls shipped/`
+
+<table width="100%">
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://uidex.site" target="_blank">
+        <img src="logos/uidex-logo.webp" alt="UIDex" height="56" />
+      </a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://chromewebstore.google.com/detail/dinodash-interactive-new/biplgpkmcbidebfejmdkgppgifjpdggi?hl=en&authuser=0" target="_blank">
+        <img src="logos/dinodash-logo.webp" alt="DinoDash" height="56" />
+      </a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://use-repostory.vercel.app" target="_blank">
+        <img src="logos/repostory-logo.webp" alt="RepoStory" height="56" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
 <!-- ══════════════ ABOUT + PROJECTS SIDE BY SIDE ══════════════ -->
 <table width="100%">
 <tr>
@@ -98,6 +123,22 @@
 </sub>
 
 <br/><br/>
+
+<!-- ══════════════ TECH STACK ══════════════ -->
+### `~ $ cat tech_stack.txt`
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,py,c,react,nextjs,tailwind,nodejs,postgres,redis,docker,opencv,git,github,vercel,figma,arduino,raspberrypi&theme=dark&perline=9" alt="Tech Stack" />
+</p>
+<p align="center">
+  <img src="https://cdn.simpleicons.org/greensock/88CE02" height="40" alt="GSAP" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" height="40" alt="Gemini" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/nvidia/76B900" height="40" alt="NVIDIA Jetson & TensorRT" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/ultralytics/111F68" height="40" alt="YOLO11" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/espressif/E7352C" height="40" alt="ESP32" />
+</p>
+
+<br/>
 
 <p align="center">
     <img
